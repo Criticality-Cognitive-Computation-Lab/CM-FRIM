@@ -1,5 +1,7 @@
 # Human and macaque reasoning analysis
 
+Primary repository: https://github.com/Criticality-Cognitive-Computation-Lab/CM-FRIM .
+
 This project preprocesses Pac-Man trajectories from humans and macaques, fits
 CM-FRIM and comparison models, extracts readable rules and contextual
 modulation, and evaluates the fitted agents offline and in closed-loop

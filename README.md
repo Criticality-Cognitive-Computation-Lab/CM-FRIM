@@ -1,15 +1,21 @@
 # CM-FRIM
 
+The primary repository is maintained by the
+[Criticality-Cognitive-Computation Lab](https://github.com/Criticality-Cognitive-Computation-Lab/CM-FRIM).
+Please use that repository for the code, extended paper, and future updates.
+
 Code for **Stable Rules, Adaptive Meanings: Context-Modulated Rules in Cognitive
 Reasoning**, accepted at AAAI-27. All code is under `reasoningMachine/`:
 preprocessing, models, simulation, evaluation, pruning, manifold/rule analyses,
 additional controls, and main-text plots. LLM collection code is excluded.
 
-The [extended paper with appendices](paper/extended.pdf) contains the main paper,
+The [extended paper with appendices](https://github.com/Criticality-Cognitive-Computation-Lab/CM-FRIM/blob/main/paper/extended.pdf) contains the main paper,
 complete model derivations, experimental settings, extracted rules, and additional
 controls. The published proceedings DOI will be added when available.
 
 ```bash
+git clone https://github.com/Criticality-Cognitive-Computation-Lab/CM-FRIM.git
+cd CM-FRIM
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r reasoningMachine/requirements.txt

@@ -5,7 +5,9 @@
 Xiangyu Shu, Liulei Li, Wenguan Wang, Tianming Yang, and Guozhang Chen.
 Accepted at AAAI-27, Main Technical Track, paper 17810.
 
-[Read the full paper with appendices](extended.pdf).
+[Read the full paper with appendices](https://github.com/Criticality-Cognitive-Computation-Lab/CM-FRIM/blob/main/paper/extended.pdf).
+
+[Code and primary repository](https://github.com/Criticality-Cognitive-Computation-Lab/CM-FRIM).
 
 This author-prepared extended version includes the main paper and technical
 appendices. It supplements the conference proceedings paper; the proceedings DOI
