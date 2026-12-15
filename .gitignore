@@ -1,0 +1,16 @@
+.venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+.pytest_cache/
+*.pt
+*.npz
+*.csv
+*.jsonl
+**/outputs/*
+!**/outputs/README.md
+**/project_data/*
+!**/project_data/README.md
+**/logs/
+*:Zone.Identifier

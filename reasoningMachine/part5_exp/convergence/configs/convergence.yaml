@@ -1,0 +1,25 @@
+{
+  "study_id": "macaque_training_size_convergence_seed42",
+  "seed": 42,
+  "requested_training_games": [62, 250, 500, 1000],
+  "existing_full_reference": {
+    "training_games": 1336,
+    "interventions_file": "outputs/experiments/exp_ablation_monkey/ablation_results.json"
+  },
+  "epochs": 35,
+  "device": "cuda",
+  "source_data_dir": "outputs/preprocessed/monkey",
+  "validation_file": "val.npz",
+  "test_file": "test.npz",
+  "batch_size": 64,
+  "sequence_length": 64,
+  "primary_interventions": [
+    "fixed_predicate_semantics",
+    "no_fast",
+    "mean_availability",
+    "fully_static"
+  ],
+  "secondary_interventions": [
+    "no_slow"
+  ]
+}
